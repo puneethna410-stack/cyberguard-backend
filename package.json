@@ -1,0 +1,18 @@
+{
+  "name": "cyberguard-publish-ready-project-v2",
+  "version": "1.0.0",
+  "description": "```bash cd cyberguard-cloud-server pip install -r requirements.txt python server.py ``` Open `http://localhost:8000` in your browser: - **01 Access Gate:** Any new user can register with an Email or Phone number and choose **User Safety Studio** or **Moderator Console**. - **02 Moderator Console:** Live incident table, high-risk alert counters, and connected device monitor. - **03 User Safety Studio:** Real-time safety score, ON/OFF cross-device toggle, category controls (Bullying, Hostile Emojis, Images/Memes/Video Captions, 18+ Adult Content), interactive text analyzer, and harassment reporting.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0"
+  }
+}

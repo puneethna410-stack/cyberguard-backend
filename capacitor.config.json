@@ -1,0 +1,9 @@
+﻿{
+  "appId": "com.cit.cyberguard",
+  "appName": "CyberGuard",
+  "webDir": "public",
+  "server": {
+    "url": "http://10.33.20.167:5000",
+    "cleartext": true
+  }
+}
